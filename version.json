@@ -1,0 +1,18 @@
+{
+ "index.wasm": {
+  "hash": "ff9a6dd128625680e561",
+  "size": 32012415
+ },
+ "index.pck": {
+  "hash": "7e837c6a1e7042c2836f",
+  "size": 656948
+ },
+ "terrain-s3tc.pck": {
+  "hash": "db5ba40ab42948392f3e",
+  "size": 13529760
+ },
+ "terrain-etc2.pck": {
+  "hash": "563d5a23618879c9df1c",
+  "size": 13529760
+ }
+}
